@@ -1,0 +1,8 @@
+{
+    "uuid": "keylight@inorganic",
+    "name": "Key Light Control",
+    "description": "Control Elgato Key Light devices from GNOME Quick Settings. Auto-discovers lights via Avahi/mDNS.",
+    "shell-version": ["45", "46", "47"],
+    "url": "https://github.com/inorganic/keylight",
+    "version-name": "1.0.0"
+}
